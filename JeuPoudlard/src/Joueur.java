@@ -16,6 +16,7 @@ public class Joueur {
         sorts.add(new Sort("Expelliarmus", 0));
         sorts.add(new Sort("Wingardium Leviosa", -10));
         sorts.add(new Sort("Incendio", 15));
+        sorts.add(new Sort("AvadaKedavra", 100));
         // TODO (TP branches) : ajouter ici un nouveau sort, par exemple Stupefix
     }
 
